@@ -28,7 +28,11 @@ Play against an intelligent computer, challenge a friend locally, or watch two A
 
 ## 📷 Screenshot
 
-> Add screenshots here.
+![Menu](assets/screenshots/menu.png)
+![Player vs Computer](assets/screenshots/pvc.png)
+![Player vs Player](assets/screenshots/pvp.png)
+![Computer vs Computer](assets/screenshots/cvc.png)
+
 
 ```
 assets/screenshots/menu.png
